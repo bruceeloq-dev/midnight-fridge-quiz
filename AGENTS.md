@@ -34,7 +34,7 @@ use the editor.
 ## Quiz landing architecture
 - Keep only the Spanish quiz introduction in src/routes/index.tsx; it has no backend and mirrors the supplied reference screen without extra sections.
 - Keep the external quiz destination in one QUIZ_URL constant.
-- Define the reference styling with semantic tokens in src/styles.css and reference the original before-and-after photography through its CDN asset pointer.
+- Define the reference styling with semantic tokens in src/styles.css and keep the original nighttime refrigerator photography through its CDN asset pointer; adapt only the layout, never substitute the requested photo.
 
 The `lint` script runs Oxlint with the rules in `oxlint.config.ts`.
 Run it after changing code and fix each finding in the code: do not disable a
