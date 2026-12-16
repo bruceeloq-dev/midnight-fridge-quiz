@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import beforeAfterImage from "../assets/ocho-before-after.jpg.asset.json";
+import kitchenImage from "../assets/kitchen-night.png.asset.json";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -66,10 +66,10 @@ function Index() {
         </h1>
         <img
           className="hero-img intro-img"
-          src={beforeAfterImage.url}
-          alt="Comparaciones de antes y después de un hombre y una mujer."
-          width={725}
-          height={900}
+          src={kitchenImage.url}
+          alt="Silueta de una persona frente a una nevera abierta en una cocina oscura por la noche."
+          width={1008}
+          height={1792}
           fetchPriority="high"
         />
         <p className="sub intro-sub">
