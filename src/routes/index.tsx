@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import kitchenImage from "../assets/kitchen-night-4x3.png.asset.json";
+import kitchenImage from "../assets/kitchen-night-vivid.webp.asset.json";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -68,8 +68,8 @@ function Index() {
           className="hero-img intro-img"
           src={kitchenImage.url}
           alt="Silhueta de uma pessoa diante de uma geladeira aberta em uma cozinha escura à noite."
-          width={1472}
-          height={1104}
+          width={1200}
+          height={900}
           fetchPriority="high"
         />
         <p className="sub intro-sub">
