@@ -209,8 +209,19 @@
   animation: rise 0.42s var(--ease);
 }
 
+.myth-label {
+  display: block;
+  width: fit-content;
+  margin: 26px auto 0;
+  color: var(--brand);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-align: center;
+}
+
 .quiz-intro h1 {
-  margin: 30px 0 14px;
+  margin: 14px 0;
   color: var(--ink);
   font-family: var(--font-heading);
   font-size: clamp(21px, 6vw, 30px);
@@ -236,12 +247,13 @@
 }
 
 .hero-img.intro-img {
-  width: auto;
+  width: 100%;
   max-width: 100%;
   height: auto;
-  max-height: max(170px, calc(100svh - 405px));
+  max-height: none;
+  aspect-ratio: 4 / 3;
   margin-inline: auto;
-  object-fit: contain;
+  object-fit: cover;
 }
 
 .sub {
@@ -283,6 +295,13 @@
 
 .intro-sub + .quiz-button {
   margin-top: 14px;
+}
+
+.microcopy {
+  margin: 12px 0 0;
+  color: var(--muted-foreground);
+  font-size: 13px;
+  text-align: center;
 }
 
 .quiz-button:hover {

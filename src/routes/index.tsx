@@ -1,19 +1,19 @@
 import { createFileRoute } from "@tanstack/react-router";
-import kitchenImage from "../assets/kitchen-night.png.asset.json";
+import kitchenImage from "../assets/kitchen-night-4x3.png.asset.json";
 
 export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "Método Ocho — Tu plan de ayuno personalizado" },
+      { title: "Método Ocho — descubra sua janela de jejum" },
       {
         name: "description",
-        content: "Responde este test gratuito de 2 minutos y recibe tu plan de ayuno personalizado.",
+        content: "Teste de 2 minutos que calcula sua janela alimentar personalizada.",
       },
-      { property: "og:title", content: "Método Ocho — Tu plan de ayuno personalizado" },
+      { property: "og:title", content: "Método Ocho — descubra sua janela de jejum" },
       {
         property: "og:description",
-        content: "Responde este test gratuito de 2 minutos y recibe tu plan de ayuno personalizado.",
+        content: "Teste de 2 minutos que calcula sua janela alimentar personalizada.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -60,24 +60,26 @@ function Index() {
       </header>
 
       <main className="quiz-intro">
+        <span className="myth-label">MITO Nº 1 DO EMAGRECIMENTO</span>
         <h1>
-          Este <em>Método de Ayuno Adaptado</em> está ayudando a Hombres y Mujeres a{" "}
-          <em>bajar de peso en 28 días</em> sin pasar hambre
+          Comer de 3 em 3 horas <em>não acelera o seu metabolismo.</em>
         </h1>
         <img
           className="hero-img intro-img"
           src={kitchenImage.url}
-          alt="Silueta de una persona frente a una nevera abierta en una cocina oscura por la noche."
-          width={1008}
-          height={1792}
+          alt="Silhueta de uma pessoa diante de uma geladeira aberta em uma cozinha escura à noite."
+          width={1472}
+          height={1104}
           fetchPriority="high"
         />
         <p className="sub intro-sub">
-          Responde este <em>test gratuito</em> de solo 2 minutos y recibe tu <em>plan personalizado</em> 👇
+          Foi uma campanha de marketing dos anos 80. Virou lei. E é uma das razões pelas quais você volta a engordar
+          toda vez que tenta.
         </p>
-        <a className="quiz-button pulse" href={QUIZ_URL}>
-          ¡QUIERO APRENDER TAMBIÉN! 😱
+        <a className="quiz-button pulse" id="cta-quiz" href={QUIZ_URL}>
+          COMEÇAR MEU TESTE DE 2 MINUTOS
         </a>
+        <p className="microcopy">15 perguntas. Sem cadastro. Resultado na hora.</p>
       </main>
     </div>
   );

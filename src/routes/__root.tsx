@@ -81,12 +81,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Método Ocho — Tu plan de ayuno personalizado" },
-      { name: "description", content: "Responde este test gratuito de 2 minutos y recibe tu plan de ayuno personalizado." },
+      { title: "Método Ocho — descubra sua janela de jejum" },
+      { name: "description", content: "Teste de 2 minutos que calcula sua janela alimentar personalizada." },
       { name: "author", content: "Método Ocho" },
       { name: "theme-color", content: "#147A52" },
-      { property: "og:title", content: "Método Ocho — Tu plan de ayuno personalizado" },
-      { property: "og:description", content: "Responde este test gratuito de 2 minutos y recibe tu plan de ayuno personalizado." },
+      { property: "og:title", content: "Método Ocho — descubra sua janela de jejum" },
+      { property: "og:description", content: "Teste de 2 minutos que calcula sua janela alimentar personalizada." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -109,7 +109,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="es">
+    <html lang="pt-BR">
       <head>
         <HeadContent />
       </head>
