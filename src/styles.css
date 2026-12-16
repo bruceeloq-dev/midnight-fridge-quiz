@@ -302,7 +302,7 @@
   border-radius: 16px;
   background: var(--brand-fill);
   box-shadow: var(--shadow-cta);
-  color: var(--on-brand);
+  color: var(--primary-foreground);
   font-size: 17px;
   font-weight: 700;
   text-align: center;
