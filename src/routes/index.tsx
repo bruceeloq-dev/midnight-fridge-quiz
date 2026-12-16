@@ -62,7 +62,7 @@ function Index() {
       <main className="quiz-intro">
         <span className="myth-label">MITO N.º 1 DE LA PÉRDIDA DE PESO</span>
         <h1>
-          Comer cada 3 horas <em>no acelera tu metabolismo.</em>
+          ¿Comer cada 3 horas acelera tu metabolismo? <em>La verdad es que no.</em>
         </h1>
         <img
           className="hero-img intro-img"
