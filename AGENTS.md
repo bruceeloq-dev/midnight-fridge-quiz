@@ -32,9 +32,9 @@ use the editor.
 ## Linting
 
 ## Quiz landing architecture
-- Keep the single-page quiz introduction in src/routes/index.tsx; it has no backend and preserves the supplied five-section copy.
-- Keep CTA destinations in one QUIZ_URL constant and sticky visibility in the tested src/lib/quiz-cta.ts helper, so all calls to action stay consistent.
-- Define editorial styling with semantic tokens in src/styles.css and reference generated photography through CDN asset pointers.
+- Keep only the Spanish quiz introduction in src/routes/index.tsx; it has no backend and mirrors the supplied reference screen without extra sections.
+- Keep the external quiz destination in one QUIZ_URL constant.
+- Define the reference styling with semantic tokens in src/styles.css and reference the original before-and-after photography through its CDN asset pointer.
 
 The `lint` script runs Oxlint with the rules in `oxlint.config.ts`.
 Run it after changing code and fix each finding in the code: do not disable a

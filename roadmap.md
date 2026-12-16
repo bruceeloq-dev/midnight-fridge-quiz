@@ -1,4 +1,4 @@
 # Trabalho atual
-- [x] Gerar a fotografia noturna conforme o prompt.
-- [x] Criar a página com os cinco blocos e a copy original.
-- [x] Verificar a imagem, os botões e a barra fixa em computador e celular.
+- [x] Ler a tela de referência e identificar sua estrutura, estilos e imagens.
+- [x] Substituir a landing editorial pela abertura do quiz em espanhol.
+- [x] Conferir a página e o botão no computador e no celular.
