@@ -76,10 +76,16 @@ function Index() {
           Fue una campaña de marketing de los años 80. Se convirtió en ley. Y es una de las razones por las que
           vuelves a engordar cada vez que lo intentas.
         </p>
-        <a className="quiz-button pulse" id="cta-quiz" href={QUIZ_URL}>
-          COMENZAR MI TEST DE 2 MINUTOS
-        </a>
-        <p className="microcopy">15 preguntas. Sin registro. Resultado al instante.</p>
+        <div className="quiz-invitation">
+          <p className="cta-hook">¿Y si el problema no fuera tu fuerza de voluntad?</p>
+          <a className="quiz-button" id="cta-quiz" href={QUIZ_URL}>
+            <span>QUIERO DESCUBRIR MI AYUNO IDEAL</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14m-6-6 6 6-6 6" />
+            </svg>
+          </a>
+          <p className="microcopy">Solo 2 minutos · Sin registro · Resultado al instante</p>
+        </div>
       </main>
     </div>
   );

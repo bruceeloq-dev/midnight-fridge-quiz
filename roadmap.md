@@ -1,3 +1,4 @@
 # Trabalho atual
-- [x] Traduzir a primeira página e os metadados para espanhol.
-- [x] Substituir a tradução literal do título por uma chamada mais natural e persuasiva.
+- [x] Destacar o convite para o quiz com copy mais provocante em espanhol.
+- [x] Manter o botão visível na parte inferior do celular sem impedir a leitura.
+- [x] Conferir o convite no computador e no celular.

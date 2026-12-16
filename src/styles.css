@@ -89,6 +89,8 @@
   --meal-soft: oklch(0.95015 0.02966 157.9);
   --shadow-soft: 0 1px 2px oklch(0.45 0.035 65 / 0.04), 0 4px 16px oklch(0.45 0.035 65 / 0.05);
   --shadow-button: 0 8px 20px oklch(0.5063 0.13978 44.81 / 0.18);
+  --shadow-cta: 0 5px 0 var(--brand), 0 12px 24px color-mix(in oklab, var(--brand-fill) 32%, transparent);
+  --shadow-dock: 0 -8px 30px color-mix(in oklab, var(--ink) 9%, transparent);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --chart-1: var(--brand-fill);
   --chart-2: var(--logo);
@@ -269,32 +271,58 @@
   font-weight: 600;
 }
 
+.quiz-invitation {
+  margin-top: 24px;
+}
+
+.cta-hook {
+  margin: 0 0 12px;
+  color: var(--brand-dark);
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-wrap: balance;
+}
+
 .quiz-button {
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   width: 100%;
-  min-height: 52px;
-  margin-top: 26px;
-  padding: 14px 20px;
+  gap: 12px;
+  min-height: 68px;
+  padding: 18px 20px;
   overflow: hidden;
   border: 0;
   border-radius: 16px;
   background: var(--brand-fill);
-  box-shadow: var(--shadow-button);
-  color: var(--surface);
+  box-shadow: var(--shadow-cta);
+  color: var(--on-brand);
   font-size: 17px;
   font-weight: 700;
   text-align: center;
   text-decoration: none;
-  text-shadow: 0 1px 2px oklch(0.41176 0.11188 44.96 / 0.45);
   cursor: pointer;
   transition: transform 0.18s var(--ease), filter 0.18s;
 }
 
-.intro-sub + .quiz-button {
-  margin-top: 14px;
+.quiz-button > span {
+  min-width: 0;
+  text-wrap: balance;
+}
+
+.quiz-button > svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .microcopy {
@@ -305,28 +333,51 @@
 }
 
 .quiz-button:hover {
-  filter: brightness(0.95);
+  filter: brightness(1.04);
+  transform: translateY(-2px);
 }
 
 .quiz-button:active {
   transform: scale(0.97);
 }
 
-.quiz-button::after {
-  position: absolute;
-  top: 0;
-  left: -70%;
-  width: 45%;
-  height: 100%;
-  background: linear-gradient(105deg, transparent, oklch(1 0 89.88 / 0.55), transparent);
-  transform: skewX(-20deg);
-  animation: sweep 2.8s ease-in-out infinite;
-  content: "";
-  pointer-events: none;
-}
+@media (max-width: 600px) {
+  html {
+    scroll-padding-top: 90px;
+    scroll-padding-bottom: calc(190px + env(safe-area-inset-bottom, 0px));
+  }
 
-.quiz-button.pulse {
-  animation: pulse 2s ease infinite;
+  .ocho-page {
+    padding-bottom: calc(190px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .quiz-invitation {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 10;
+    margin: 0;
+    padding: 14px 18px calc(14px + env(safe-area-inset-bottom, 0px));
+    border-top: 1px solid var(--border);
+    background: var(--background);
+    box-shadow: var(--shadow-dock);
+  }
+
+  .cta-hook {
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+
+  .quiz-button {
+    min-height: 64px;
+    padding: 14px 16px;
+    font-size: 15px;
+    line-height: 1.3;
+  }
+
+  .microcopy {
+    margin-top: 13px;
+    font-size: 11px;
+  }
 }
 
 :where(a, button, input, [tabindex]):focus-visible {
@@ -335,20 +386,9 @@
   border-radius: 12px;
 }
 
-@keyframes sweep {
-  0% { left: -70%; }
-  55%, 100% { left: 130%; }
-}
-
-@keyframes pulse {
-  0% { box-shadow: var(--shadow-button), 0 0 0 0 oklch(0.74998 0.1668 50.54 / 0.45); }
-  70% { box-shadow: var(--shadow-button), 0 0 0 14px oklch(0.74998 0.1668 50.54 / 0); }
-  100% { box-shadow: var(--shadow-button), 0 0 0 0 oklch(0.74998 0.1668 50.54 / 0); }
-}
-
 @keyframes rise {
-  0% { opacity: 0; transform: translateY(10px); }
-  100% { opacity: 1; transform: none; }
+  0% { opacity: 0; }
+  100% { opacity: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {

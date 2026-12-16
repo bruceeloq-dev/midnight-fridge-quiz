@@ -34,6 +34,7 @@ use the editor.
 ## Quiz landing architecture
 - Keep only the quiz introduction in src/routes/index.tsx; it has no backend, uses the first brief's hero copy translated into Spanish and keeps the reference's light visual without extra sections.
 - Keep the external quiz destination in one QUIZ_URL constant.
+- Keep one quiz CTA in normal desktop flow and a safe-area-aware bottom dock on mobile, with reserved page space so all introduction content remains readable.
 - Define the reference styling with semantic tokens in src/styles.css and use the original nighttime refrigerator photography expanded to 4:3 through its CDN asset pointer; never substitute the requested photo.
 
 The `lint` script runs Oxlint with the rules in `oxlint.config.ts`.
