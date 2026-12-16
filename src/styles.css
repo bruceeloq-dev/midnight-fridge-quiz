@@ -90,6 +90,8 @@
   --shadow-soft: 0 1px 2px oklch(0.45 0.035 65 / 0.04), 0 4px 16px oklch(0.45 0.035 65 / 0.05);
   --shadow-button: 0 8px 20px oklch(0.5063 0.13978 44.81 / 0.18);
   --shadow-cta: 0 5px 0 var(--brand), 0 12px 24px color-mix(in oklab, var(--brand-fill) 32%, transparent);
+  --cta-glow: color-mix(in oklab, var(--brand-fill) 45%, transparent);
+  --cta-sheen: color-mix(in oklab, var(--surface) 55%, transparent);
   --shadow-dock: 0 -8px 30px color-mix(in oklab, var(--ink) 9%, transparent);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --chart-1: var(--brand-fill);
@@ -307,6 +309,18 @@
   text-decoration: none;
   cursor: pointer;
   transition: transform 0.18s var(--ease), filter 0.18s;
+  animation: cta-pulse 2s ease infinite;
+}
+
+.quiz-button::after {
+  position: absolute;
+  inset: 0 auto 0 -70%;
+  width: 45%;
+  background: linear-gradient(105deg, transparent, var(--cta-sheen), transparent);
+  transform: skewX(-20deg);
+  animation: cta-sweep 2.8s ease-in-out infinite;
+  content: "";
+  pointer-events: none;
 }
 
 .quiz-button > span {
@@ -391,7 +405,22 @@
   100% { opacity: 1; }
 }
 
+@keyframes cta-sweep {
+  0% { left: -70%; }
+  55%, 100% { left: 130%; }
+}
+
+@keyframes cta-pulse {
+  0%, 100% { box-shadow: var(--shadow-cta), 0 0 0 0 var(--cta-glow); }
+  70% { box-shadow: var(--shadow-cta), 0 0 0 14px transparent; }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .quiz-button,
+  .quiz-button::after {
+    animation: none;
+  }
+
   *, ::before, ::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
