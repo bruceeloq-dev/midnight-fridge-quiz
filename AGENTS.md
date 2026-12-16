@@ -32,7 +32,7 @@ use the editor.
 ## Linting
 
 ## Quiz landing architecture
-- Keep only the quiz introduction in src/routes/index.tsx; it has no backend, uses the first brief's Portuguese hero copy and keeps the reference's light visual without extra sections.
+- Keep only the quiz introduction in src/routes/index.tsx; it has no backend, uses the first brief's hero copy translated into Spanish and keeps the reference's light visual without extra sections.
 - Keep the external quiz destination in one QUIZ_URL constant.
 - Define the reference styling with semantic tokens in src/styles.css and use the original nighttime refrigerator photography expanded to 4:3 through its CDN asset pointer; never substitute the requested photo.
 

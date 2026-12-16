@@ -5,15 +5,15 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "Método Ocho — descubra sua janela de jejum" },
+      { title: "Método Ocho — descubre tu ventana de ayuno" },
       {
         name: "description",
-        content: "Teste de 2 minutos que calcula sua janela alimentar personalizada.",
+        content: "Test de 2 minutos que calcula tu ventana alimentaria personalizada.",
       },
-      { property: "og:title", content: "Método Ocho — descubra sua janela de jejum" },
+      { property: "og:title", content: "Método Ocho — descubre tu ventana de ayuno" },
       {
         property: "og:description",
-        content: "Teste de 2 minutos que calcula sua janela alimentar personalizada.",
+        content: "Test de 2 minutos que calcula tu ventana alimentaria personalizada.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -60,26 +60,26 @@ function Index() {
       </header>
 
       <main className="quiz-intro">
-        <span className="myth-label">MITO Nº 1 DO EMAGRECIMENTO</span>
+        <span className="myth-label">MITO N.º 1 DE LA PÉRDIDA DE PESO</span>
         <h1>
-          Comer de 3 em 3 horas <em>não acelera o seu metabolismo.</em>
+          Comer cada 3 horas <em>no acelera tu metabolismo.</em>
         </h1>
         <img
           className="hero-img intro-img"
           src={kitchenImage.url}
-          alt="Silhueta de uma pessoa diante de uma geladeira aberta em uma cozinha escura à noite."
+          alt="Silueta de una persona frente a un refrigerador abierto en una cocina oscura por la noche."
           width={1200}
           height={900}
           fetchPriority="high"
         />
         <p className="sub intro-sub">
-          Foi uma campanha de marketing dos anos 80. Virou lei. E é uma das razões pelas quais você volta a engordar
-          toda vez que tenta.
+          Fue una campaña de marketing de los años 80. Se convirtió en ley. Y es una de las razones por las que
+          vuelves a engordar cada vez que lo intentas.
         </p>
         <a className="quiz-button pulse" id="cta-quiz" href={QUIZ_URL}>
-          COMEÇAR MEU TESTE DE 2 MINUTOS
+          COMENZAR MI TEST DE 2 MINUTOS
         </a>
-        <p className="microcopy">15 perguntas. Sem cadastro. Resultado na hora.</p>
+        <p className="microcopy">15 preguntas. Sin registro. Resultado al instante.</p>
       </main>
     </div>
   );
